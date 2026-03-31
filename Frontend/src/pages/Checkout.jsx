@@ -57,7 +57,7 @@ export default function Checkout() {
 
         // Create payment intent
         const response = await axios.post(
-          "http://localhost:3001/api/payments/create-payment-intent",
+          "https://dj-pizzaria.onrender.com/api/payments/create-payment-intent",
           {
             amount: payableTotal * 100,
             currency: "inr",
@@ -185,7 +185,7 @@ export default function Checkout() {
         };
 
         const orderResponse = await axios.post(
-          "http://localhost:3001/api/orders",
+          "https://dj-pizzaria.onrender.com/api/orders",
           orderData,
           {
             headers: {
@@ -418,7 +418,7 @@ export default function Checkout() {
                   };
 
                   const orderResponse = await axios.post(
-                    "http://localhost:3001/api/orders",
+                    "https://dj-pizzaria.onrender.com/api/orders",
                     orderData,
                     {
                       headers: {

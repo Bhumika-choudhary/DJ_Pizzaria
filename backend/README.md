@@ -57,7 +57,7 @@ cp .env.example .env
 Edit `.env` file:
 
 ```
-PORT=6000
+PORT=5000
 NODE_ENV=development
 MONGODB_URI=mongodb://localhost:27017/dj-pizzaria
 JWT_SECRET=your_super_secret_jwt_key_here
@@ -378,7 +378,7 @@ See the updated React components in `src/pages/Login.jsx` and `src/pages/Registe
 
 ```bash
 # Find and kill process using port 000
-lsof -i :6000
+lsof -i :5000
 kill -9 <PID>
 ```
 

@@ -20,7 +20,9 @@ const app = express();
 app.use(cors({
   origin: [
     process.env.FRONTEND_URL || 'http://localhost:5173',
+    'https://dj-pizzaria.onrender.com',
     'http://127.0.0.1:49591',
+    'http://localhost:5173',
     'http://localhost:5174',
     'http://127.0.0.1:5173',
     'http://127.0.0.1:5174'
@@ -101,7 +103,7 @@ app.use((err, req, res, next) => {
    START SERVER (WITH PORT SAFETY)
 ===================================================== */
 
-const PORT = process.env.PORT || 6000;
+const PORT = process.env.PORT || 5000;
 
 const server = app.listen(PORT, () => {
   console.log(`🚀 Server running on port ${PORT}`);

@@ -10,6 +10,6 @@ router.post('/create-payment-intent', createPaymentIntent);
 router.post('/confirm-payment', confirmPayment);
 
 // Stripe webhook handler
-router.post('/webhook', express.raw({type: 'application/json'}), handleWebhook);
+router.post('/webhook', handleWebhook);
 
 export default router;
